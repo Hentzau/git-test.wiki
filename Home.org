@@ -1,0 +1,6 @@
+So you can associate Wiki pages with repositories? That's pretty cool.
+
+|Table|Test|Column|Headers|
+|-----+----+------+-------|
+|one|two|three|four|
+
